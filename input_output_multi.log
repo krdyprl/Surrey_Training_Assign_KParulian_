@@ -1,0 +1,68 @@
+000 (232.000.000) 2026-03-04 13:53:22 Job submitted from host: <172.29.232.102:9618?addrs=172.29.232.102-9618&alias=node02.eseic.surreyears.local&noUDP&sock=schedd_1349_e159>
+...
+000 (239.000.000) 2026-03-04 13:54:18 Job submitted from host: <172.29.232.102:9618?addrs=172.29.232.102-9618&alias=node02.eseic.surreyears.local&noUDP&sock=schedd_1349_e159>
+...
+040 (239.000.000) 2026-03-04 13:54:40 Started transferring input files
+	Transferring to host: <172.29.232.111:9618?addrs=172.29.232.111-9618&alias=node11.eseic.surreyears.local&noUDP&sock=slot1_2_7811_4e57_33>
+...
+040 (232.000.000) 2026-03-04 13:54:40 Started transferring input files
+	Transferring to host: <172.29.232.111:9618?addrs=172.29.232.111-9618&alias=node11.eseic.surreyears.local&noUDP&sock=slot1_1_7811_4e57_32>
+...
+040 (239.000.000) 2026-03-04 13:54:40 Finished transferring input files
+...
+040 (232.000.000) 2026-03-04 13:54:40 Finished transferring input files
+...
+040 (239.000.000) 2026-03-04 13:54:41 Started transferring output files
+...
+040 (239.000.000) 2026-03-04 13:54:41 Finished transferring output files
+...
+021 (239.000.000) 2026-03-04 13:54:41 Error from starter on slot1_2@node11.eseic.surreyears.local:
+	Failed to transfer files: SHADOW at 172.29.232.102 failed to send file(s) to <172.29.232.111:43481>: |Error: 1 total failures: first failure: reading from file /home/eseic.k.p.2305356@SURREYEARS.local/session2/Data_IN.csv: (errno 2) No such file or directory; STARTER failed to receive file(s) from <172.29.232.102:9618>
+	Code 13 Subcode 2
+...
+040 (232.000.000) 2026-03-04 13:54:41 Started transferring output files
+...
+004 (239.000.000) 2026-03-04 13:54:41 Job was evicted. Code 13 Subcode 2
+	(0) CPU times
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+	0  -  Run Bytes Sent By Job
+	0  -  Run Bytes Received By Job
+	Reason: Transfer input files failure at access point node02 while sending files to execution point slot1_2@node11.eseic.surreyears.local. Details: 1 total failures: first failure: reading from file /home/eseic.k.p.2305356@SURREYEARS.local/session2/Data_IN.csv: (errno 2) No such file or directory
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 1         1 
+	   Disk (KB)            :     5810    10240     10240 
+	   GPUs                 :                           0 
+	   Memory (MB)          :               128       128 
+...
+012 (239.000.000) 2026-03-04 13:54:42 Job was held.
+	Transfer input files failure at access point node02 while sending files to execution point slot1_2@node11.eseic.surreyears.local. Details: 1 total failures: first failure: reading from file /home/eseic.k.p.2305356@SURREYEARS.local/session2/Data_IN.csv: (errno 2) No such file or directory
+	Code 13 Subcode 2
+...
+021 (232.000.000) 2026-03-04 13:54:42 Error from starter on slot1_1@node11.eseic.surreyears.local:
+	Failed to transfer files: SHADOW at 172.29.232.102 failed to send file(s) to <172.29.232.111:37169>: |Error: 1 total failures: first failure: reading from file /home/eseic.k.p.2305356@SURREYEARS.local/session2/Data_IN.csv: (errno 2) No such file or directory; STARTER failed to receive file(s) from <172.29.232.102:9618>
+	Code 13 Subcode 2
+...
+004 (232.000.000) 2026-03-04 13:54:42 Job was evicted. Code 13 Subcode 2
+	(0) CPU times
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+	0  -  Run Bytes Sent By Job
+	0  -  Run Bytes Received By Job
+	Reason: Transfer input files failure at access point node02 while sending files to execution point slot1_1@node11.eseic.surreyears.local. Details: 1 total failures: first failure: reading from file /home/eseic.k.p.2305356@SURREYEARS.local/session2/Data_IN.csv: (errno 2) No such file or directory
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :     5817    10240     10240 
+	   GPUs                 :                           0 
+	   Memory (MB)          :               128       128 
+...
+012 (232.000.000) 2026-03-04 13:54:42 Job was held.
+	Transfer input files failure at access point node02 while sending files to execution point slot1_1@node11.eseic.surreyears.local. Details: 1 total failures: first failure: reading from file /home/eseic.k.p.2305356@SURREYEARS.local/session2/Data_IN.csv: (errno 2) No such file or directory
+	Code 13 Subcode 2
+...
+009 (239.000.000) 2026-03-10 11:35:48 Job was aborted.
+	via condor_rm (by user condor)
+...
+009 (232.000.000) 2026-03-10 11:35:48 Job was aborted.
+	via condor_rm (by user condor)
+...
